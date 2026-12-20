@@ -1,0 +1,13 @@
+
+build/
+build-*/
+.qtc/
+CMakeLists.txt.user*
+*.autosave
+
+android/.gradle/
+android/build/
+android/local.properties
+
+*.db
+*.db-journal
