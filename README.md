@@ -13,3 +13,17 @@
 * **Язык и фреймворк:** C++17, Qt 6.9 (Qt Quick / QML, Qt Sql)
 * **База данных:** SQLite
 * **Сборка:** CMake, Ninja, Android NDK / Gradle
+
+## Скриншоты
+
+<img width="648" height="1280" alt="document_5278656961611609998" src="https://github.com/user-attachments/assets/1a5bad11-4ae1-434e-b0ff-2662e7f57901" />
+
+<img width="656" height="1280" alt="document_5278656961611609999" src="https://github.com/user-attachments/assets/eeb6acc0-f084-4972-925c-811cc9a83e21" />
+
+<img width="658" height="1280" alt="document_5278656961611610000" src="https://github.com/user-attachments/assets/d18c986e-afb3-4e24-a59a-0f126adf02e0" />
+
+<img width="652" height="1280" alt="document_5278656961611610001" src="https://github.com/user-attachments/assets/618dc6b2-d86b-4ce0-b69f-d64fa9143c0a" />
+
+
+
+
